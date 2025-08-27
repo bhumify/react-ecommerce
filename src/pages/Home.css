@@ -1,0 +1,123 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+.hero-sec{
+  display: flex;
+  width: 100%;
+  min-height: 90vh;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: rgb(70, 71, 63);
+  padding: 20px;
+  
+}
+
+.left-col h1{
+  font-size: clamp(28px,6vw,48px);
+  font-family:'Times New Roman', Times, serif;
+  color:white;
+}
+
+.left-col p{
+  font-size: 20px;
+  margin-top: 15px;
+  color:white;
+}
+
+.left-col span{
+  font-size: 66px;
+  color: rgb(153, 136, 43);
+}
+
+
+.left-col button {
+  margin-top: 35px;
+  width: 140px;                 
+  height: 45px;                  
+  border-radius: 8px;            
+  border: none;
+  outline: none;
+  background-color:rgb(183, 164, 53);  
+  color: white;
+  font-weight: 500;
+  display: inline-flex;         
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.left-col button svg {
+  margin-left: 6px;             
+  transition: transform 0.3s ease;
+}
+
+.left-col button:hover {
+  background-color: rgb(175, 180, 25);  
+}
+
+.left-col button:hover svg {
+  transform: translateY(2px);   }
+
+
+
+
+.right-col{
+  margin-left: 80px;
+}
+
+@media(max-width:768px){
+
+  
+  .left-col h1{
+    font-size: 44px;
+  }
+  .left-col p{
+    font-size: 18px;
+  }
+  .left-col span{
+    font-size: 63px;
+  }
+  .left-col button{
+    width: 118px;
+    height:38px;
+
+  }
+}
+@media(max-width:420px){
+
+  .hero-sec{
+    display: flex;
+    flex-direction: column;
+  
+
+  }
+  .left-col h1{
+    font-size: 40px;
+  }
+  .left-col p{
+    font-size: 16px;
+  }
+  .left-col span{
+    font-size: 60px;
+  }
+  .left-col button{
+    width: 115px;
+    height:34px;    
+  }
+
+  .right-col{
+    margin-left: 0;
+    margin-top: 20px;
+  }
+
+  .right-col img{
+    max-width: 100%;
+    height:auto;
+    
+  }
+}

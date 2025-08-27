@@ -1,0 +1,25 @@
+
+
+.products-grid{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap:20px;
+  padding:140px 20px 140px 20px;
+  align-items: stretch;
+  background-color: rgb(131, 125, 125);
+
+}
+
+
+@media (max-width: 768px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+@media (max-width: 480px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+}
